@@ -5,7 +5,7 @@ A short, opinionated shelf for designers who build: the books, courses, certific
 Not an awesome-list. Deliberately small. If something is here, I've used it and I'd recommend it to a specific kind of person for a specific reason.
 
 Maintained by [Denys Sergushkin](https://sergushkin.com) · Principal Product Designer · Agentic UX for B2B and ERP · I prototype in code.
-Last updated: 2026-11-10
+Last updated: 2026-12-10
 
 ## How I pick
 
@@ -95,10 +95,12 @@ Things I want to check out but haven't. No verdicts here — that's the point.
 - **[anthropics/skills](https://github.com/anthropics/skills)** — Anthropic · Skill — The official skills repo: document skills, mcp-builder, skill-creator and frontend-design. Reading frontend-design first, then trying it in Claude Code on the next agentic-ux-lab experiment.
 - **[Impeccable](https://github.com/pbakaus/impeccable)** — Paul Bakaus · Skill — Design checks and polish commands for coding agents, plus a Chrome extension and PR checks. Testing the extension on my live demos before installing it in a repo. Install only from the original repo — several forks share the name.
 - **[Taste Skill](https://www.tasteskill.dev/)** — Leon Lin · Skill — A SKILL.md that infers a design direction from the brief, bans common AI-UI patterns and ends with a hard pre-flight checklist. Overlaps a lot with frontend-design; reading its ban list and checklist as a reviewer's cheat sheet before deciding whether to install it.
+- **[Agentic Engineering](https://www.oreilly.com/library/view/agentic-engineering/0642572392291/)** — Addy Osmani, O'Reilly 2027 · Book — How to delegate real engineering work to coding agents without losing control: context engineering, specs and skills, subagents and long-running agents, quality gates, and the human cost of orchestrating them. Early Release on O'Reilly, final edition due Sep 2027. Reading it for the parts on specs, skills and review loops, which map directly onto designing agentic UX.
 - **[Designing Autonomous AI](https://www.amazon.com/Designing-Autonomous-AI-Machine-Teaching/dp/1098110757)** — Kence Anderson, O'Reilly 2022 · Book — Reinforcement learning for industrial control, not LLMs. Checking whether his skill-decomposition method transfers to designing agentic workflows.
 
 ## Changelog
 
+- **2026-12** — Agentic Engineering (Addy Osmani) to Backlog.
 - **2026-11** — Three design skills to Backlog: anthropics/skills, Impeccable, Taste Skill. Currently section started.
 - **2026-10** — Shelf created. Certifications section with five entries triaged. First Backlog entry.
 
