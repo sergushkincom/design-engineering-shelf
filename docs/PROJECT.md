@@ -26,17 +26,18 @@ A reader should be able to tell why an item is here, who it is for, and when to 
 - Certifications: five full entries with verdicts.
 - Currently: two short entries for work in progress.
 - Backlog: short entries for items not yet used.
-- Changelog for October and November 2026.
+- Books: three full entries (AI Engineering, Co-Intelligence, The Alignment Problem).
+- Changelog for October, November and December 2026.
 - MIT license.
 - `scripts/check_entries.py` and unit tests. CI runs them on every pull request and on pushes to `main`.
 - Weekly lychee link check of `README.md`, also on demand and on pull requests that touch the README or the link-check files.
 - Issue form for shelf suggestions.
 
-Start here, Books, Courses, Skills & prompts, Talks, and People still use the `*(to add)*` placeholder. Open issue #4 asks for real entries in Start here, Books, and Courses.
+Start here, Courses, Skills & prompts, Talks, and People still use the `*(to add)*` placeholder. Open issue #4 asks for real entries in Start here, Books, and Courses.
 
 ## What is next
 
-- Fill Start here, Books, and Courses with items Denys has actually used.
+- Fill Start here and Courses with items Denys has actually used.
 - Fill Skills & prompts, Talks, and People the same way, after the work is done.
 - Move a Backlog item into a full section only after it has been read, taken, passed, or used, with price, time, level, and a verdict.
 - Remove an entry when Denys stops recommending it.
