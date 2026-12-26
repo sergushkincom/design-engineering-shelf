@@ -5,7 +5,7 @@ A short, opinionated shelf for designers who build: the books, courses, certific
 Not an awesome-list. Deliberately small. If something is here, I've used it and I'd recommend it to a specific kind of person for a specific reason.
 
 Maintained by [Denys Sergushkin](https://sergushkin.dev) · Principal Product Designer · Agentic UX for B2B and ERP · I prototype in code.
-Last updated: 2026-11-10
+Last updated: 2026-12-26
 
 ## How I pick
 
@@ -49,7 +49,9 @@ If you're a product designer moving toward design engineering and agentic UX, th
 
 ## Books
 
-- *(to add)*
+- **[AI Engineering](https://www.amazon.com/AI-Engineering-Building-Applications-Foundation/dp/1098166302)** — Chip Huyen · Book · $ (~$80) · ~16 h · Working · **Worth it** — I keep this here for building products on foundation models someone else trained, including prompts, context, and checking output. Caveat: O'Reilly lists it as intermediate to advanced, and the later chapters on finetuning and serving go past that day-to-day work.
+- **[Co-Intelligence](https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/)** — Ethan Mollick · Book · $ (~$30) · ~5 h · Starter · **Worth it** — I keep this here for working with AI day to day while a person still makes the final decision. Caveat: the examples are from 2023–2024, so the tools have moved on even if the habits have not.
+- **[The Alignment Problem](https://wwnorton.com/books/The-Alignment-Problem)** — Brian Christian · Book · $ (~$20) · ~14 h · Working · **Worth it** — I keep this here for seeing when a system does well on the metric and still misses what was meant. Caveat: it came out in 2020, before ChatGPT, so it covers machine learning in general.
 
 ## Courses
 
@@ -99,6 +101,7 @@ Things I want to check out but haven't. No verdicts here — that's the point.
 
 ## Changelog
 
+- **2026-12** — Three books: AI Engineering, Co-Intelligence, The Alignment Problem.
 - **2026-11** — Three design skills to Backlog: anthropics/skills, Impeccable, Taste Skill. Currently section started.
 - **2026-10** — Shelf created. Certifications section with five entries triaged. First Backlog entry.
 
