@@ -4,7 +4,7 @@ Project passport for [github.com/sergushkincom/design-engineering-shelf](https:/
 
 The README is the product. GitHub renders it. The shelf is a short, first-person list of resources for designers who build.
 
-Maintained by [Denys Sergushkin](https://sergushkin.com).
+Maintained by [Denys Sergushkin](https://sergushkin.dev).
 
 ## Goals
 
