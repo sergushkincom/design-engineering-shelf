@@ -1,2 +1,3 @@
 # Links that block automated checkers. Check these by hand.
 # One regex per line.
+^https://www\.amazon\.
